@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vychádza z konsolidovaného znenia zverejneného na štátnom portáli [Slov-Lex](https://www.slov-lex.sk/), ktoré je účinné od **15. 5. 2026**. Text bol stiahnutý strojovo, jeho integrita je overená kontrolným súčtom SHA-256 a doslovné znenie v komentári sa so zdrojom zhoduje bez skracovania. Výklad nevyužíva komerčné právne databázy; opiera sa o samotný text zákona, jeho vnútorné súvislosti a poznámky pod čiarou. **Judikatúra nie je súčasťou tejto verzie.** Ku dňu spracovania (8. 12. 2026) Slov-Lex neeviduje žiadne budúce znenie zákona.
+Komentár vychádza z konsolidovaného znenia zverejneného na štátnom portáli [Slov-Lex](https://www.slov-lex.sk/), ktoré je účinné od **15. 5. 2026**. Text bol stiahnutý strojovo, jeho integrita je overená kontrolným súčtom SHA-256 a doslovné znenie v komentári sa so zdrojom zhoduje bez skracovania. Výklad nevyužíva komerčné právne databázy; opiera sa o samotný text zákona, jeho vnútorné súvislosti a poznámky pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Ku dňu spracovania (8. 12. 2026) Slov-Lex neeviduje žiadne budúce znenie zákona.
 
 ## Základné údaje
 

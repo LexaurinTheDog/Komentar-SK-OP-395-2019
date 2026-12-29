@@ -392,6 +392,11 @@ Písmeno e) má veľký praktický význam: každá zmena údaja zapísaného v 
 
 Odsek 2 oprávňuje príslušný útvar, príslušníka Policajného zboru alebo zastupiteľský úrad neplatný preukaz odobrať. Ide o oprávnenie, nie povinnosť; jeho uplatnenie je zároveň dôvodom na vydanie potvrdenia o občianskom preukaze podľa § 12 ods. 1 písm. b). Na neplatnosť potvrdenia a preukazu bez podoby tváre sa § 11 vzťahuje primerane (§ 12 ods. 6, § 14 ods. 4).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [12Svp/17/2022](https://obcan.justice.sk/content/public/item/8fff0e09-1cc6-4238-8713-e6304d611f37) — 30. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-12Svp-17-2022.md)
+  > „O tom svedčí i ten fakt, že žiaden z týchto 17 voličov nepristúpil k zmene občianskeho preukazu, ktorý musí obsahovať aj aktuálny údaj o adrese trvalého pobytu, a ak ho neobsahuje, je to dôvod neplatnosti občianskeho preukazu [§ 11 ods. 1 písm. e) zákona č. 395/2019 Z. z. o občianskych preukazoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov]. Rovnako boli títo občania povinní požiadať o vydanie nového občianskeho preukazu, pretože nastala jeho neplatnosť, a to podľa § 15 ods. 1 písm. a) uvedeného zákona do 30 dní odo dňa tejto neplatnosti.“
+
 ### § 12 — Potvrdenie o občianskom preukaze
 
 **Znenie predpisu:**
